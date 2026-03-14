@@ -3,8 +3,5 @@ resource "aws_instance" "this" {
   instance_type = var.instance_type
   vpc_security_group_ids = var.sg_ids
 
-  tags = {
-    Name = "terraform"
-    Project = "roboshop"
-  }
+   tags = local.ec2_final_tags
 }
